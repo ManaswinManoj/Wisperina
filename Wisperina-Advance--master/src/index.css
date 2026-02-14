@@ -1,0 +1,169 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --radius: 0.125rem;
+    --background: 340 96% 3%;
+    --foreground: 142 100% 50%;
+    --card: 340 80% 5%;
+    --card-foreground: 142 100% 50%;
+    --popover: 340 90% 4%;
+    --popover-foreground: 142 100% 50%;
+    --primary: 142 100% 50%;
+    --primary-foreground: 340 96% 3%;
+    --secondary: 180 100% 50%;
+    --secondary-foreground: 340 96% 3%;
+    --muted: 340 50% 10%;
+    --muted-foreground: 142 50% 40%;
+    --accent: 142 100% 50%;
+    --accent-foreground: 340 96% 3%;
+    --destructive: 0 100% 50%;
+    --border: 142 100% 30%;
+    --input: 340 50% 10%;
+    --ring: 142 100% 50%;
+    --chart-1: 142 100% 50%;
+    --chart-2: 180 100% 50%;
+    --chart-3: 0 100% 50%;
+    --chart-4: 60 100% 50%;
+    --chart-5: 300 100% 50%;
+    --sidebar-background: 340 90% 4%;
+    --sidebar-foreground: 142 100% 50%;
+    --sidebar-primary: 142 100% 50%;
+    --sidebar-primary-foreground: 340 96% 3%;
+    --sidebar-accent: 340 50% 10%;
+    --sidebar-accent-foreground: 142 100% 50%;
+    --sidebar-border: 142 100% 20%;
+    --sidebar-ring: 142 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --emotion-happy: 142 100% 50%;
+    --emotion-sad: 180 100% 50%;
+    --emotion-angry: 0 100% 50%;
+    --emotion-surprised: 60 100% 50%;
+    --emotion-fearful: 300 100% 50%;
+    --emotion-neutral: 142 50% 40%;
+  }
+
+  .dark {
+    --background: 340 96% 3%;
+    --foreground: 142 100% 50%;
+    --card: 340 80% 5%;
+    --card-foreground: 142 100% 50%;
+    --popover: 340 90% 4%;
+    --popover-foreground: 142 100% 50%;
+    --primary: 142 100% 50%;
+    --primary-foreground: 340 96% 3%;
+    --secondary: 180 100% 50%;
+    --secondary-foreground: 340 96% 3%;
+    --muted: 340 50% 10%;
+    --muted-foreground: 142 50% 40%;
+    --accent: 142 100% 50%;
+    --accent-foreground: 340 96% 3%;
+    --destructive: 0 100% 50%;
+    --border: 142 100% 30%;
+    --input: 340 50% 10%;
+    --ring: 142 100% 50%;
+    --chart-1: 142 100% 50%;
+    --chart-2: 180 100% 50%;
+    --chart-3: 0 100% 50%;
+    --chart-4: 60 100% 50%;
+    --chart-5: 300 100% 50%;
+    --sidebar-background: 340 90% 4%;
+    --sidebar-foreground: 142 100% 50%;
+    --sidebar-primary: 142 100% 50%;
+    --sidebar-primary-foreground: 340 96% 3%;
+    --sidebar-accent: 340 50% 10%;
+    --sidebar-accent-foreground: 142 100% 50%;
+    --sidebar-border: 142 100% 20%;
+    --sidebar-ring: 142 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --emotion-happy: 142 100% 50%;
+    --emotion-sad: 180 100% 50%;
+    --emotion-angry: 0 100% 50%;
+    --emotion-surprised: 60 100% 50%;
+    --emotion-fearful: 300 100% 50%;
+    --emotion-neutral: 142 50% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Courier New', monospace;
+  }
+}
+
+@layer utilities {
+  .glow-border {
+    box-shadow: 0 0 10px hsl(var(--primary) / 0.5), 0 0 20px hsl(var(--primary) / 0.3);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 10px hsl(var(--primary) / 0.8), 0 0 20px hsl(var(--primary) / 0.5);
+  }
+
+  .matrix-grid {
+    background-image: 
+      linear-gradient(hsl(var(--primary) / 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--primary) / 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .emotion-happy {
+    color: hsl(var(--emotion-happy));
+  }
+
+  .emotion-sad {
+    color: hsl(var(--emotion-sad));
+  }
+
+  .emotion-angry {
+    color: hsl(var(--emotion-angry));
+  }
+
+  .emotion-surprised {
+    color: hsl(var(--emotion-surprised));
+  }
+
+  .emotion-fearful {
+    color: hsl(var(--emotion-fearful));
+  }
+
+  .emotion-neutral {
+    color: hsl(var(--emotion-neutral));
+  }
+
+  .bg-emotion-happy {
+    background-color: hsl(var(--emotion-happy) / 0.2);
+  }
+
+  .bg-emotion-sad {
+    background-color: hsl(var(--emotion-sad) / 0.2);
+  }
+
+  .bg-emotion-angry {
+    background-color: hsl(var(--emotion-angry) / 0.2);
+  }
+
+  .bg-emotion-surprised {
+    background-color: hsl(var(--emotion-surprised) / 0.2);
+  }
+
+  .bg-emotion-fearful {
+    background-color: hsl(var(--emotion-fearful) / 0.2);
+  }
+
+  .bg-emotion-neutral {
+    background-color: hsl(var(--emotion-neutral) / 0.2);
+  }
+}
